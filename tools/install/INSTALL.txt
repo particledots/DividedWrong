@@ -1,0 +1,65 @@
+Divided Wrong, version 0.1.0: install and set up
+
+INSTALL (once per Mac)
+1. Unzip.
+2. Open Terminal and run:   xattr -dr com.apple.quarantine ~/Downloads/DividedWrong-macOS/*
+   (adjust the path if you unzipped elsewhere; this clears the "downloaded from internet" block)
+3. Double-click Install-Unofficial-Plugin.command in this folder. It asks for your Mac password once and installs the
+   Audio Unit (DividedWrong.component) for all users. It does not install the VST3.
+4. Open Logic. If Divided Wrong is missing: Settings > Plug-in Manager, select Divided Wrong, Reset & Rescan Selection.
+
+FIRST TRY (no mapper needed)
+5. Make a Software Instrument track with any instrument. Click an empty MIDI FX slot (above the instrument):
+   Audio Units > particledots > Divided Wrong.
+6. Press Play. Two melodies start. It only runs while Logic plays.
+7. For drums: put it above a drum kit and choose the preset Kick The Ladder.
+
+THE MAPPER (once per Mac; only if you want values and gates to move knobs)
+Logic has no CV, so Divided Wrong sends 3-Bit, 8-Bit, the gates and its clock's speed as MIDI CC, and a Scripter script turns
+them into knob moves.
+8. On that track, in the MIDI FX slot below Divided Wrong: Scripter.
+9. In Scripter, click "Open Script in Editor". Select everything in the editor and delete it.
+10. Open "Divided Wrong Mapper (paste into Scripter).txt" from this folder, select all, copy, paste it into the Script
+    Editor, click "Run Script", and close the editor.
+11. In Scripter's preset menu (top of its window) choose "Save As..." and call it Divided Wrong Mapper.
+    From now on it is in Scripter's preset menu on this Mac.
+
+EACH TRACK WITH THE MAPPER
+12. MIDI FX slot: Divided Wrong. A slot below it: Scripter with the Divided Wrong Mapper preset.
+13. On Divided Wrong switch on what you want to send: SENDS CC 21 (8-Bit), SENDS CC 20 (3-Bit), GATES + CLOCK AS CC.
+14. In Scripter: choose a lane's source. Open its target, choose "Learn plug-in parameter", then move once the knob you want
+    moved. Min % and Max % set how far it sweeps (max below min turns it upside down).
+    Lanes 1 to 4 come set to 3-Bit, 8-Bit, Clock and Clock speed. Up to 8 lanes; for more, add a second Scripter with the same
+    preset below the first.
+Its CC (channel 4: CC 20 to 22, 52 to 54 and 102 to 112) stop at the mapper; notes and everything else pass through.
+
+WITH KAYAK UMMULATOR (the two modules' link)
+On the hardware a cable at the back carries the K-ACCUMULATOR's UFG pulse to the clock, and its Mod to the data. In Logic a MIDI
+effect comes before the instrument and can hear nothing from it, so here Divided Wrong leads and Kayak Ummulator follows.
+15. Instrument slot: Kayak Ummulator. MIDI FX slots: Divided Wrong, and below it Scripter with the Divided Wrong Mapper preset.
+16. Divided Wrong: choose the preset Kayak Link.
+17. Kayak Ummulator, UFG section: choose ONE-SHOT, and switch KEYS TRIGGER off.
+18. Scripter, lane 3 (Clock): target, "Learn plug-in parameter", then click Kayak's TRIGGER button once.
+19. Scripter, lane 4 (Clock speed): target, "Learn plug-in parameter", then move Kayak's UFG TIME knob once.
+    Leave Min at 0 and Max at 100.
+Now every clock starts one UFG cycle that lasts exactly as long as the clock, feedback included, and moves Kayak's Delta-Sigma
+pattern on by one step.
+20. Lanes 1 (3-Bit) and 2 (8-Bit) are the patch cables: learn any Kayak knob, for example SHAPE or FREQ. Other gates can click
+    NEW STEP, or anything else with a button.
+- Data is set to Mod: a stand-in for Kayak's Mod, not the Mod itself. Set RATIO to the number under Kayak's HARMONIC (with
+  FOLLOWS on UFG) for the same kind of pattern.
+- For chaos choose 3-BIT or 8-BIT under FEEDBACK: the clock speeds up and slows down, and Kayak's UFG with it.
+- A knob moved by Scripter follows within one audio buffer. Keep WIDTH at 50% or more at fast steps, so that no trigger is
+  shorter than a buffer.
+
+GOOD TO KNOW
+- Knobs and numbers: drag up or down; hold Shift for fine moves; double-click for the default.
+- RESTART At Play: every start begins the pattern afresh, wherever you start; a cycle does not. With a number of bars it begins
+  afresh at those bars, and the same bar always plays the same notes.
+- CHANCE: fully left, new data all the time; fully right, the pattern is locked. A locked pattern is forgotten at Stop unless you
+  press KEEP, which makes it the START pattern (saved with the project).
+- WRITE and RESET act on the next clock, however short the press.
+- Preset: Init and ten presets. They never change Scale, Key or the channels. Only Kayak Link touches the CC switches. Choosing
+  the preset already shown loads it again.
+- Dimmed controls do nothing with the present settings.
+- Two particledots plugins on one track must be set to different CC channels (they are, unless you change them).

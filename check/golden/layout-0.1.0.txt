@@ -1,0 +1,68 @@
+0 step v1 | Step | range 0.000..11.000 step 1.000 skew 1.000 | default 9.000 | choices 4 bars;2 bars;1 bar;1/2;1/2T;1/4;1/4T;1/8;1/8T;1/16;1/16T;1/32
+1 width v1 | Width | range 5.000..95.000 step 1.000 skew 1.000 | default 50.000
+2 restart v1 | Restart | range 0.000..6.000 step 1.000 skew 1.000 | default 0.000 | choices At Play;1 bar;2 bars;4 bars;8 bars;16 bars;32 bars
+3 seed v1 | Seed | range 1.000..999.000 step 1.000 skew 1.000 | default 1.000
+4 reset v1 | Reset | range 0.000..1.000 step 1.000 skew 1.000 | default 0.000 | switch
+5 resetBy v1 | Reset by | range 0.000..16.000 step 1.000 skew 1.000 | default 0.000 | choices Off;2 clocks;3 clocks;4 clocks;5 clocks;6 clocks;7 clocks;8 clocks;9 clocks;10 clocks;11 clocks;12 clocks;13 clocks;14 clocks;15 clocks;16 clocks;1-Bit
+6 feedbackFrom v1 | Feedback from | range 0.000..2.000 step 1.000 skew 1.000 | default 0.000 | choices Off;3-Bit;8-Bit
+7 feedbackAmount v1 | Feedback amount | range -100.000..100.000 step 1.000 skew 1.000 | default 50.000
+8 feedbackTiming v1 | Feedback timing | range 0.000..1.000 step 1.000 skew 1.000 | default 0.000 | choices Free;In time
+9 sendClock v1 | Clock to | range 0.000..2.000 step 1.000 skew 1.000 | default 0.000 | choices Off;Bus 1;Bus 2
+10 send2 v1 | /2 to | range 0.000..2.000 step 1.000 skew 1.000 | default 1.000 | choices Off;Bus 1;Bus 2
+11 send3 v1 | /3 to | range 0.000..2.000 step 1.000 skew 1.000 | default 1.000 | choices Off;Bus 1;Bus 2
+12 send4 v1 | /4 to | range 0.000..2.000 step 1.000 skew 1.000 | default 0.000 | choices Off;Bus 1;Bus 2
+13 send5 v1 | /5 to | range 0.000..2.000 step 1.000 skew 1.000 | default 2.000 | choices Off;Bus 1;Bus 2
+14 send6 v1 | /6 to | range 0.000..2.000 step 1.000 skew 1.000 | default 0.000 | choices Off;Bus 1;Bus 2
+15 send7 v1 | /7 to | range 0.000..2.000 step 1.000 skew 1.000 | default 2.000 | choices Off;Bus 1;Bus 2
+16 send8 v1 | /8 to | range 0.000..2.000 step 1.000 skew 1.000 | default 0.000 | choices Off;Bus 1;Bus 2
+17 length v1 | Length | range 0.000..7.000 step 1.000 skew 1.000 | default 6.000 | choices 2;3;4;5;6;7;8;16
+18 direction v1 | Direction | range 0.000..1.000 step 1.000 skew 1.000 | default 0.000 | choices Forward;Reverse
+19 flipBy v1 | Flip by | range 0.000..9.000 step 1.000 skew 1.000 | default 0.000 | choices Off;/2;/3;/4;/5;/6;/7;/8;Bus 2;1-Bit
+20 chance v1 | Chance | range 0.000..100.000 step 1.000 skew 1.000 | default 0.000
+21 write v1 | Write | range 0.000..2.000 step 1.000 skew 1.000 | default 0.000 | choices Off;High;Low
+22 data v1 | Data | range 0.000..8.000 step 1.000 skew 1.000 | default 0.000 | choices Noise;/2;/3;/4;/5;/6;/7;/8;Mod
+23 startPattern v1 | Start pattern | range 0.000..255.000 step 1.000 skew 1.000 | default 1.000
+24 on2 v1 | /2 plays | range 0.000..1.000 step 1.000 skew 1.000 | default 0.000 | switch
+25 on3 v1 | /3 plays | range 0.000..1.000 step 1.000 skew 1.000 | default 0.000 | switch
+26 on4 v1 | /4 plays | range 0.000..1.000 step 1.000 skew 1.000 | default 0.000 | switch
+27 on5 v1 | /5 plays | range 0.000..1.000 step 1.000 skew 1.000 | default 0.000 | switch
+28 on6 v1 | /6 plays | range 0.000..1.000 step 1.000 skew 1.000 | default 0.000 | switch
+29 on7 v1 | /7 plays | range 0.000..1.000 step 1.000 skew 1.000 | default 0.000 | switch
+30 on8 v1 | /8 plays | range 0.000..1.000 step 1.000 skew 1.000 | default 0.000 | switch
+31 onBus1 v1 | Bus 1 plays | range 0.000..1.000 step 1.000 skew 1.000 | default 0.000 | switch
+32 onBus2 v1 | Bus 2 plays | range 0.000..1.000 step 1.000 skew 1.000 | default 0.000 | switch
+33 on1Bit v1 | 1-Bit plays | range 0.000..1.000 step 1.000 skew 1.000 | default 0.000 | switch
+34 note2 v1 | /2 note | range 0.000..127.000 step 1.000 skew 1.000 | default 42.000
+35 note3 v1 | /3 note | range 0.000..127.000 step 1.000 skew 1.000 | default 37.000
+36 note4 v1 | /4 note | range 0.000..127.000 step 1.000 skew 1.000 | default 36.000
+37 note5 v1 | /5 note | range 0.000..127.000 step 1.000 skew 1.000 | default 39.000
+38 note6 v1 | /6 note | range 0.000..127.000 step 1.000 skew 1.000 | default 45.000
+39 note7 v1 | /7 note | range 0.000..127.000 step 1.000 skew 1.000 | default 56.000
+40 note8 v1 | /8 note | range 0.000..127.000 step 1.000 skew 1.000 | default 38.000
+41 noteBus1 v1 | Bus 1 note | range 0.000..127.000 step 1.000 skew 1.000 | default 51.000
+42 noteBus2 v1 | Bus 2 note | range 0.000..127.000 step 1.000 skew 1.000 | default 46.000
+43 note1Bit v1 | 1-Bit note | range 0.000..127.000 step 1.000 skew 1.000 | default 54.000
+44 velocity v1 | Velocity | range 1.000..127.000 step 1.000 skew 1.000 | default 96.000
+45 channel v1 | Channel | range 1.000..16.000 step 1.000 skew 1.000 | default 1.000
+46 v3On v1 | 3-Bit plays notes | range 0.000..1.000 step 1.000 skew 1.000 | default 1.000 | switch
+47 v3PlaysOn v1 | 3-Bit plays on | range 0.000..3.000 step 1.000 skew 1.000 | default 2.000 | choices Change;Bus 1;Bus 2;1-Bit
+48 v3Lasts v1 | 3-Bit lasts | range 0.000..1.000 step 1.000 skew 1.000 | default 1.000 | choices Pulse;To next
+49 v3Lowest v1 | 3-Bit lowest octave | range 0.000..6.000 step 1.000 skew 1.000 | default 2.000
+50 v3Range v1 | 3-Bit range | range 0.000..3.000 step 1.000 skew 1.000 | default 0.000 | choices 1 octave;2 octaves;3 octaves;4 octaves
+51 v3Velocity v1 | 3-Bit velocity | range 1.000..127.000 step 1.000 skew 1.000 | default 96.000
+52 v3Channel v1 | 3-Bit channel | range 1.000..16.000 step 1.000 skew 1.000 | default 3.000
+53 v8On v1 | 8-Bit plays notes | range 0.000..1.000 step 1.000 skew 1.000 | default 1.000 | switch
+54 v8PlaysOn v1 | 8-Bit plays on | range 0.000..3.000 step 1.000 skew 1.000 | default 1.000 | choices Change;Bus 1;Bus 2;1-Bit
+55 v8Lasts v1 | 8-Bit lasts | range 0.000..1.000 step 1.000 skew 1.000 | default 0.000 | choices Pulse;To next
+56 v8Lowest v1 | 8-Bit lowest octave | range 0.000..6.000 step 1.000 skew 1.000 | default 3.000
+57 v8Range v1 | 8-Bit range | range 0.000..3.000 step 1.000 skew 1.000 | default 1.000 | choices 1 octave;2 octaves;3 octaves;4 octaves
+58 v8Velocity v1 | 8-Bit velocity | range 1.000..127.000 step 1.000 skew 1.000 | default 96.000
+59 v8Channel v1 | 8-Bit channel | range 1.000..16.000 step 1.000 skew 1.000 | default 2.000
+60 scale v1 | Scale | range 0.000..27.000 step 1.000 skew 1.000 | default 17.000 | choices Major (Ionian);Dorian;Phrygian;Lydian;Mixolydian;Aeolian (Natural Minor);Locrian;Harmonic Minor;Melodic Minor;Harmonic Major;Hungarian Minor;Phrygian Dominant;Double Harmonic (Byzantine);Neapolitan Minor;Neapolitan Major;Enigmatic;Major Pentatonic;Minor Pentatonic;Blues;Hirajoshi;In Sen;Kumoi;Iwato;Whole Tone;Octatonic (Whole-Half);Octatonic (Half-Whole);Prometheus;Chromatic
+61 key v1 | Key | range 0.000..11.000 step 1.000 skew 1.000 | default 0.000 | choices C;C#;D;D#;E;F;F#;G;G#;A;A#;B
+62 cc3Bit v1 | 3-Bit sends CC | range 0.000..1.000 step 1.000 skew 1.000 | default 0.000 | switch
+63 cc8Bit v1 | 8-Bit sends CC | range 0.000..1.000 step 1.000 skew 1.000 | default 0.000 | switch
+64 ccChannel v1 | CC channel | range 1.000..16.000 step 1.000 skew 1.000 | default 4.000
+65 preset v1 | Preset | range 0.000..10.000 step 1.000 skew 1.000 | default 0.000 | choices Init;Two Against Three;Kick The Ladder;Locked Eight;Sixteen Mirror;Palindrome;Seven Count;Burst;Strange Loop;Slow Rungs;Kayak Link
+66 modRatio v1 | Mod ratio | range 0.010..16.000 step 0.010 skew 0.249 | default 1.620
+67 gateCc v1 | Gates and clock as CC | range 0.000..1.000 step 1.000 skew 1.000 | default 0.000 | switch
