@@ -7,7 +7,8 @@ used only to understand how it behaves.
 
 In Logic: a MIDI FX slot of a Software Instrument track, **Audio Units > particledots > Divided Wrong**.
 
-Status: **version 0.1.0 (milestone 1 of 1): built, waiting for the test in Logic.**
+Status: **version 0.1.0, finished (milestone 1 of 1).** Tested in Logic by Bryn on 2026-12-31 on both Macs (M4 Mac mini and Intel):
+everything works. The link with Kayak Ummulator was tested in Logic on the Intel Mac: works, and Scripter learns Kayak's Trigger button.
 
 ## What it does
 
